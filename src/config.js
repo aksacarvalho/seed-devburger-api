@@ -1,4 +1,4 @@
 export const config = {
-  userToken: '',
+  userToken: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImM1ZGRlMmI5LWQzYTQtNGQ3ZS1hZDQ2LTc1NjRjZjY0MWZiNyIsImFkbWluIjp0cnVlLCJuYW1lIjoiQWtzYSIsImlhdCI6MTc2ODQyNjM2OSwiZXhwIjoxNzcxMDE4MzY5fQ._K3fupyvtiWBNl1z1hauAS6wUah3nglzcJ3jD3TGoS4',
   apiUrl: 'http://localhost:3001'
 }
